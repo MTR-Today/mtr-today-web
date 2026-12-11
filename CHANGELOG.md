@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.16.189](https://github.com/MTR-Today/mtr-today-web/compare/v1.16.188...v1.16.189) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @tanstack/react-query to v5.108.6 ([#2365](https://github.com/MTR-Today/mtr-today-web/issues/2365)) ([da0e622](https://github.com/MTR-Today/mtr-today-web/commit/da0e622bca18da0c46dca55dbbfafdc97b2ccad1))
+* **deps:** update dependency @tanstack/react-query to v5.108.7 ([#2368](https://github.com/MTR-Today/mtr-today-web/issues/2368)) ([adcf603](https://github.com/MTR-Today/mtr-today-web/commit/adcf6038473f2ddee9607ee8db9ebbcd93d09565))
+* **deps:** update dependency @tanstack/react-router to v1.171.0 ([#2363](https://github.com/MTR-Today/mtr-today-web/issues/2363)) ([339af76](https://github.com/MTR-Today/mtr-today-web/commit/339af7684d5c3ff2296e56af2f51b2fd54109e48))
+* **deps:** update dependency motion to v15.0.2 ([#2369](https://github.com/MTR-Today/mtr-today-web/issues/2369)) ([d4c6e0e](https://github.com/MTR-Today/mtr-today-web/commit/d4c6e0e997bf791240d8b47ab57945029ee2bc63))
+
 ## [1.16.188](https://github.com/MTR-Today/mtr-today-web/compare/v1.16.187...v1.16.188) (2026-12-08)
 
 
