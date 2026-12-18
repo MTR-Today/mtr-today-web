@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.16.191](https://github.com/MTR-Today/mtr-today-web/compare/v1.16.190...v1.16.191) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency i18next to v27.2.13 ([#2375](https://github.com/MTR-Today/mtr-today-web/issues/2375)) ([7c6379e](https://github.com/MTR-Today/mtr-today-web/commit/7c6379e44e1fd1c8222fb862789db50654f12544))
+* **deps:** update dependency motion to v15.0.3 ([#2376](https://github.com/MTR-Today/mtr-today-web/issues/2376)) ([57bffab](https://github.com/MTR-Today/mtr-today-web/commit/57bffab6d09abb9ff9321bde8e70c17d6f3717bc))
+
 ## [1.16.190](https://github.com/MTR-Today/mtr-today-web/compare/v1.16.189...v1.16.190) (2026-12-15)
 
 
