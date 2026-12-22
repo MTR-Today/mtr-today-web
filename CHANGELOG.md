@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.16.192](https://github.com/MTR-Today/mtr-today-web/compare/v1.16.191...v1.16.192) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @tanstack/react-query to v5.108.9 ([#2383](https://github.com/MTR-Today/mtr-today-web/issues/2383)) ([abcf565](https://github.com/MTR-Today/mtr-today-web/commit/abcf5655bf25f026d8e93e4e3bc6adf1b433759f))
+* **deps:** update dependency i18next to v27.2.15 ([#2384](https://github.com/MTR-Today/mtr-today-web/issues/2384)) ([3ddeb6c](https://github.com/MTR-Today/mtr-today-web/commit/3ddeb6c0d5934905aa415f36017c2443cf7cc705))
+
 ## [1.16.191](https://github.com/MTR-Today/mtr-today-web/compare/v1.16.190...v1.16.191) (2026-12-18)
 
 
