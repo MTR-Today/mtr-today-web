@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.195](https://github.com/MTR-Today/mtr-today-web/compare/v1.16.194...v1.16.195) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ramda to v0.33.0 ([#2390](https://github.com/MTR-Today/mtr-today-web/issues/2390)) ([63f64db](https://github.com/MTR-Today/mtr-today-web/commit/63f64db72487c9e6757e98a611dd6879692be662))
+
 ## [1.16.194](https://github.com/MTR-Today/mtr-today-web/compare/v1.16.193...v1.16.194) (2026-12-23)
 
 
