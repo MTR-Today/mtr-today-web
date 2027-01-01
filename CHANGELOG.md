@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.16.196](https://github.com/MTR-Today/mtr-today-web/compare/v1.16.195...v1.16.196) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @react-hookz/web to v26.1.1 ([#2400](https://github.com/MTR-Today/mtr-today-web/issues/2400)) ([569dde1](https://github.com/MTR-Today/mtr-today-web/commit/569dde1b96a66646abe1af50f0571815d80581b6))
+* **deps:** update dependency @react-hookz/web to v26.1.4 ([#2402](https://github.com/MTR-Today/mtr-today-web/issues/2402)) ([ac90693](https://github.com/MTR-Today/mtr-today-web/commit/ac906935787601b7f1d0e5d56a877d3a1e709ff3))
+* **deps:** update dependency @tanstack/react-query to v5.108.10 ([#2399](https://github.com/MTR-Today/mtr-today-web/issues/2399)) ([c54aaf9](https://github.com/MTR-Today/mtr-today-web/commit/c54aaf93cbc91d1948a053a625fa17022627d6b4))
+* **deps:** update dependency @tanstack/react-query to v5.109.0 ([#2401](https://github.com/MTR-Today/mtr-today-web/issues/2401)) ([ed71ae8](https://github.com/MTR-Today/mtr-today-web/commit/ed71ae8ad12843b2dc829d76204880a6a61bcceb))
+* **deps:** update dependency @tanstack/react-router to v1.172.0 ([#2392](https://github.com/MTR-Today/mtr-today-web/issues/2392)) ([0e52251](https://github.com/MTR-Today/mtr-today-web/commit/0e522518619da8c85130d139e391035e878df743))
+* **deps:** update dependency @tanstack/react-router to v1.172.1 ([#2394](https://github.com/MTR-Today/mtr-today-web/issues/2394)) ([5808768](https://github.com/MTR-Today/mtr-today-web/commit/5808768480321e8c645f9348853fb4c4bcd98d2e))
+* **deps:** update dependency graphql to v17.2.0 ([#2403](https://github.com/MTR-Today/mtr-today-web/issues/2403)) ([ce39f50](https://github.com/MTR-Today/mtr-today-web/commit/ce39f508d0710d50e7c525523e275de7548ba8a4))
+* **deps:** update dependency i18next to v27.2.17 ([#2397](https://github.com/MTR-Today/mtr-today-web/issues/2397)) ([3e2f8b3](https://github.com/MTR-Today/mtr-today-web/commit/3e2f8b38272a8e29564e0ba106271d082b8164fd))
+* **deps:** update dependency react-i18next to v18.0.5 ([#2398](https://github.com/MTR-Today/mtr-today-web/issues/2398)) ([938673e](https://github.com/MTR-Today/mtr-today-web/commit/938673e673333e1fb25aa4fce4f4d74037cf4b07))
+
 ## [1.16.195](https://github.com/MTR-Today/mtr-today-web/compare/v1.16.194...v1.16.195) (2026-12-24)
 
 
