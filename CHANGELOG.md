@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.197](https://github.com/MTR-Today/mtr-today-web/compare/v1.16.196...v1.16.197) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency motion to v15.0.4 ([#2404](https://github.com/MTR-Today/mtr-today-web/issues/2404)) ([4cdbe6c](https://github.com/MTR-Today/mtr-today-web/commit/4cdbe6c74aadf75113c025af9eb341c45c865240))
+
 ## [1.16.196](https://github.com/MTR-Today/mtr-today-web/compare/v1.16.195...v1.16.196) (2027-01-01)
 
 
